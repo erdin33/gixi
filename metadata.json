@@ -1,0 +1,6 @@
+{
+  "name": "Gixi Health Engine",
+  "description": "Core AI Engine dan Dashboard Kesehatan untuk perhitungan IMT (Indeks Massa Tubuh) & Rekomendasi Kalori, serta Analisis Nutrisi Foto Makanan Multimodal berbasis Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
